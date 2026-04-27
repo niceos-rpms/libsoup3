@@ -1,0 +1,202 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://wiki.gnome.org/Projects/libsoup"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.0-or-later AND LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libsoup3",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libsoup3"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.6.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "d365fa9f48ce1224a88acfa630df072d133a8699f28ea6f6b010efcd944fe1ca"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "8ee5e630f9dacc96a0d1439a58c58337722aca0aa914e3503b9a890e18759bac"
+        }
+      ],
+      "purl": "pkg:rpm/libsoup3@3.6.5-1",
+      "type": "library",
+      "version": "3.6.5-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6891765aac3e949017945c3eaebd8cc8216df772456dc9f460976fbdb7ada234"
+        }
+      ],
+      "name": "libsoup-3.6.5.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://download.gnome.org/sources/libsoup/3.6/libsoup-3.6.5.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libsoup-3.6.5.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c84248ddc092f97c1de67715d8073cb7ae4800a850dc6bd2cc774270e82c116c"
+        }
+      ],
+      "name": "CVE-2025-32908-1.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/libsoup/CVE-2025-32908-1.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "CVE-2025-32908-1.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "dfa167e47736260926d6f89480773976802523a20781028343a1bb5aa48d97f3"
+        }
+      ],
+      "name": "CVE-2025-32908-2.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/libsoup/CVE-2025-32908-2.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "CVE-2025-32908-2.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d7aa98c44ba5f356a7771d147457340f2cd063c73487c589b8fdd852c7b8fd47"
+        }
+      ],
+      "name": "CVE-2025-32914.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/libsoup/CVE-2025-32914.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "CVE-2025-32914.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://wiki.gnome.org/Projects/libsoup"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.0-or-later AND LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libsoup3",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libsoup3"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.6.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "d365fa9f48ce1224a88acfa630df072d133a8699f28ea6f6b010efcd944fe1ca"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "8ee5e630f9dacc96a0d1439a58c58337722aca0aa914e3503b9a890e18759bac"
+        }
+      ],
+      "purl": "pkg:rpm/libsoup3@3.6.5-1",
+      "type": "library",
+      "version": "3.6.5-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

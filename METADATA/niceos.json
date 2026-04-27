@@ -1,0 +1,161 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libsoup3:libsoup3:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autogen",
+      "cmake",
+      "glib-devel",
+      "glib-networking",
+      "gnutls-devel",
+      "gobject-introspection-devel",
+      "httpd",
+      "intltool",
+      "krb5-devel",
+      "libpsl-devel",
+      "libxml2-devel",
+      "meson",
+      "nghttp2-devel",
+      "python3-devel",
+      "python3-tools",
+      "sqlite-devel"
+    ],
+    "Requires": [
+      "glib-devel",
+      "glib-networking",
+      "krb5",
+      "libpsl",
+      "libpsl-devel",
+      "libsoup3 = 3.6.5-1",
+      "libxml2",
+      "libxml2-devel",
+      "nghttp2",
+      "nghttp2-devel",
+      "sqlite-devel",
+      "sqlite-libs"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libsoup3@3.6.5-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "8ee5e630f9dacc96a0d1439a58c58337722aca0aa914e3503b9a890e18759bac",
+  "metadata_format": 2,
+  "package_dir": "libsoup3",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libsoup3.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libsoup-3.6.5.tar.xz",
+        "gost12": "383eb75be12082ecfd5d8af7c1c702b9460aff32a16ec4fd5c22874be24573fc",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libsoup-3.6.5.tar.xz",
+        "remote_url": "https://download.gnome.org/sources/libsoup/3.6/libsoup-3.6.5.tar.xz",
+        "sha256": "6891765aac3e949017945c3eaebd8cc8216df772456dc9f460976fbdb7ada234",
+        "size": 1568404,
+        "token": "https://download.gnome.org/sources/libsoup/3.6/libsoup-3.6.5.tar.xz",
+        "wanted": "libsoup-3.6.5.tar.xz"
+      },
+      {
+        "dst_name": "CVE-2025-32908-1.patch",
+        "gost12": "b415d5d1edebf0102c7e996a6d8e88b1973f0ad6a4cd73673dc53abd6b793c0c",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "CVE-2025-32908-1.patch",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/libsoup/CVE-2025-32908-1.patch",
+        "sha256": "c84248ddc092f97c1de67715d8073cb7ae4800a850dc6bd2cc774270e82c116c",
+        "size": 2953,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/libsoup/CVE-2025-32908-1.patch",
+        "wanted": "CVE-2025-32908-1.patch"
+      },
+      {
+        "dst_name": "CVE-2025-32908-2.patch",
+        "gost12": "65de93f290af2d560609dd83227ddc2c9498c986189ef422ab0e18515a7ab8d0",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "CVE-2025-32908-2.patch",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/libsoup/CVE-2025-32908-2.patch",
+        "sha256": "dfa167e47736260926d6f89480773976802523a20781028343a1bb5aa48d97f3",
+        "size": 2173,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/libsoup/CVE-2025-32908-2.patch",
+        "wanted": "CVE-2025-32908-2.patch"
+      },
+      {
+        "dst_name": "CVE-2025-32914.patch",
+        "gost12": "bd03d957d87646c9bbdf21e2ea67599fdb2d2b987982399be061dc269ce376a2",
+        "index": 2,
+        "kind": "Patch",
+        "pool_path": "CVE-2025-32914.patch",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/libsoup/CVE-2025-32914.patch",
+        "sha256": "d7aa98c44ba5f356a7771d147457340f2cd063c73487c589b8fdd852c7b8fd47",
+        "size": 3719,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/libsoup/CVE-2025-32914.patch",
+        "wanted": "CVE-2025-32914.patch"
+      }
+    ],
+    "patches_total": 3,
+    "sources_total": 1,
+    "total": 4
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.6.5-1",
+    "gost12": "730007283c2e6812e53434aea9bf3ff5d8f1b6917be26246a280100de0cf301c",
+    "license": "LGPL-2.0-or-later AND LGPL-2.1-or-later",
+    "name_tag": "libsoup3",
+    "preprocessed_sha256": "bee7f9d4a611e68ea8d1102c9971a6cd755b550dff6efed1f34d9b506b47bef6",
+    "release": "1",
+    "sha256": "d365fa9f48ce1224a88acfa630df072d133a8699f28ea6f6b010efcd944fe1ca",
+    "summary": "HTTP client and server library for GNOME",
+    "url": "https://wiki.gnome.org/Projects/libsoup",
+    "version": "3.6.5"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "download.gnome.org",
+      "raw.githubusercontent.com",
+      "wiki.gnome.org"
+    ]
+  }
+}

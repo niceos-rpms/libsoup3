@@ -1,0 +1,66 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libsoup3",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "3.6.5-1",
+        "old": "3.6.5-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libsoup3",
+        "old": "libsoup3"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "3.6.5",
+        "old": "3.6.5"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 4,
+      "old_total": 4,
+      "removed": [],
+      "unchanged": [
+        "CVE-2025-32908-1.patch",
+        "CVE-2025-32908-2.patch",
+        "CVE-2025-32914.patch",
+        "libsoup-3.6.5.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "d365fa9f48ce1224a88acfa630df072d133a8699f28ea6f6b010efcd944fe1ca",
+      "exists_in_core": true,
+      "new_sha256": "d365fa9f48ce1224a88acfa630df072d133a8699f28ea6f6b010efcd944fe1ca",
+      "old_lock_sha256": "d365fa9f48ce1224a88acfa630df072d133a8699f28ea6f6b010efcd944fe1ca"
+    },
+    "spec_file": "libsoup3.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libsoup3",
+  "run_id": "20260427T175349Z"
+}
